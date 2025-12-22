@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Yuxing Liu / Personal Homepage"
+title                    : "Personal Homepage of Yuxing Liu"
 title_separator          : "-"
-name                     : &name "Yuxing Liu"
+name                     : &name "Yuxing Liu 刘煜星"
 description              : &description "CS PhD student in UIUC"
 url                      : https://infinity-stars.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"

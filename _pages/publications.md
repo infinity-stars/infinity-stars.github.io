@@ -20,6 +20,10 @@ author_profile: true
   Rui Pan\*, **Yuxing Liu\***, Xiaoyu Wang, and Tong Zhang. [[ICLR 2024]](https://openreview.net/forum?id=CIqjp9yTDq)
 
 ## Preprints 
+* Optimizer-Model Consistency: Full Finetuning with the Same Optimizer as Pretraining Forgets Less. \
+  **Yuxing Liu**, Jianyu Wang, and Tong Zhang. [[arXiv]](https://arxiv.org/pdf/2605.06654)
+* StoSignSGD: Unbiased Structural Stochasticity Fixes SignSGD for Training Large Language Models. \
+  Dingzhi Yu\*, Rui Pan\*, **Yuxing Liu\***, Difan Zou, and Tong Zhang. [[arXiv]](https://arxiv.org/pdf/2604.15416)
 * Unbiased Gradient Low-Rank Projection.\
   Rui Pan\*, Yang Luo\*, **Yuxing Liu\***, You Yang, and Tong Zhang. [[arXiv]](https://arxiv.org/pdf/2510.17802)
 * Theoretical Analysis on how Learning Rate Warmup Accelerates Convergence.\

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Yuxing Liu 刘煜星 — Machine Learning &amp; Optimization</title>
+    <title>Yuxing Liu's home page</title>
     <meta name="description" content="Yuxing Liu is a Computer Science PhD student at UIUC working at the intersection of machine learning and optimization.">
     <meta name="author" content="Yuxing Liu">
     <meta name="theme-color" content="#ffffff">
@@ -16,12 +16,13 @@
     <link rel="stylesheet" href="/assets/css/main.css">
 
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Yuxing Liu 刘煜星">
+    <meta property="og:title" content="Yuxing Liu's home page">
     <meta property="og:description" content="Machine learning and optimization researcher at UIUC.">
     <meta property="og:url" content="https://infinity-stars.github.io/">
     <meta property="og:image" content="https://infinity-stars.github.io/images/profile.jpg">
     <meta property="og:image:alt" content="Yuxing Liu playing Go">
     <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Yuxing Liu's home page">
 
     <script>
       document.documentElement.classList.add('js');
@@ -135,7 +136,7 @@
             <article class="research-item">
               <div>
                 <h3>Optimization and training foundations</h3>
-                <p>Better understanding the effectiveness of practical training algorithms, from both theoretical analysis and empirical observation, and a viewpoint beyond purely loss comparison.</p>
+                <p>Better understanding the training and optimization process in large foundation model training, from both theoretical analysis and empirical observation viewpoints.</p>
               </div>
             </article>
             <article class="research-item">
@@ -147,7 +148,7 @@
             <article class="research-item">
               <div>
                 <h3>Efficiency of large foundation models</h3>
-                <p>improving foundation model inference efficiency through architecture modifications and better inference pipelines like speculative decoding and beyond.</p>
+                <p>Improving foundation model inference efficiency through architecture modifications and better inference pipelines like speculative decoding and beyond.</p>
               </div>
             </article>
           </div>
@@ -158,6 +159,10 @@
 
           <ul class="news-list">
             <!-- Copy this <li> block to add another update. Keep the newest item first. -->
+            <li class="news-item">
+              <time datetime="2026-11-24">Nov 24, 2026</time>
+              <p>Our new paper, <strong>Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions</strong>, is now available on <a href="https://arxiv.org/abs/2611.33111" target="_blank" rel="noopener">arXiv</a>. We find that draft models are often underconfident relative to the target model and simple temperature scaling of the draft distribution improves acceptance length by up to about 10% with almost no additional cost.</p>
+            </li>
             <li class="news-item">
               <time datetime="2026-08-25">Aug 25, 2026</time>
               <p>Our paper <strong>StoSignSGD: Unbiased Structural Stochasticity Fixes SignSGD for Training Large Language Models</strong> published a new version on <a href="https://arxiv.org/abs/2604.15416v2" target="_blank" rel="noopener">arXiv</a>. We added more low-precision training experiments (FP8 and FP4), showing the potential of StoSignSGD under low-precision settings, such as physical AI.</p>
@@ -178,6 +183,19 @@
 
           <ul class="publication-list">
             <!-- Copy, remove, or reorder one complete publication-item block when editing this selected list. -->
+            <li class="publication-item">
+              <article>
+                <div class="publication-meta"><span class="venue venue-preprint">Preprint</span><span>2026</span></div>
+                <div class="publication-content">
+                  <h3>Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions</h3>
+                  <p class="authors"><strong>Yuxing Liu</strong>, Wei Zuo, Walid Krichene, Tong Zhang, and Li Zhang.</p>
+                  <div class="publication-links">
+                    <a href="https://arxiv.org/abs/2611.33111" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
             <li class="publication-item">
               <article>
                 <div class="publication-meta"><span class="venue venue-preprint">Preprint</span><span>2026</span></div>

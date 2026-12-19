@@ -385,22 +385,29 @@ a:hover {
   line-height: 1.65;
 }
 
-.news-list {
+.news-list,
+.blog-list {
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--line);
   list-style: none;
 }
 
-.news-item {
+.news-item,
+.blog-item {
   display: grid;
   grid-template-columns: 6rem minmax(0, 1fr);
   gap: 24px;
   padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line);
 }
 
-.news-item time {
+.news-item:last-child,
+.blog-item:last-child {
+  padding-bottom: 0;
+}
+
+.news-item time,
+.blog-item time {
   color: var(--muted);
   font-size: 0.8rem;
   font-variant-numeric: tabular-nums;
@@ -408,11 +415,24 @@ a:hover {
   line-height: 1.65;
 }
 
-.news-item p {
+.news-item p,
+.blog-item p {
   margin: 0;
   color: var(--text);
   font-size: 0.92rem;
   line-height: 1.65;
+}
+
+.blog-item {
+  align-items: baseline;
+  padding-block: 22px;
+}
+
+.blog-item h3 {
+  margin: 0 0 6px;
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.45;
 }
 
 .section-heading {
@@ -787,7 +807,8 @@ a:hover {
     font-size: 1.45rem;
   }
 
-  .news-item {
+  .news-item,
+  .blog-item {
     grid-template-columns: 1fr;
     gap: 3px;
     padding: 15px 0;

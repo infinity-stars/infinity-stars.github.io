@@ -909,6 +909,12 @@ a:hover {
     padding: 14px 15px;
   }
 
+  .blog-item h3 {
+    font-size: clamp(1rem, 4.9vw, 1.125rem);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
   .publication-item article {
     padding: 15px;
   }
